@@ -1,0 +1,1 @@
+Twitter API has basically 4 main objects. Tweets, users, entities and places.
